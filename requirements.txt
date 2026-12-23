@@ -1,0 +1,5 @@
+streamlit>=1.36
+supabase>=2.5
+Pillow>=10.0
+streamlit-autorefresh>=1.0.1
+rawpy>=0.21; platform_system != "Windows"
